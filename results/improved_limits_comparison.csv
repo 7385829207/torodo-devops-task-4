@@ -1,0 +1,4 @@
+ratio_limit,minimum_requests,minimum_rate_difference,consecutive_minutes,bad_releases_stopped,good_releases_stopped_by_mistake,bad_releases_missed
+2.0,200,0.1,2,6,12,4
+2.5,250,0.2,2,4,4,6
+3.0,300,0.3,2,3,0,7
